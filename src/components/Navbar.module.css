@@ -1,0 +1,47 @@
+.navbar {
+  background-color: gray;
+  color: white;
+  padding: 1rem 2rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navList {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+  margin: 0;
+  padding: 0;
+  justify-content: center;
+}
+
+.navItem {
+  font-weight: 500;
+  transition: opacity 0.2s ease;
+}
+
+.navItem:hover {
+  opacity: 0.8;
+}
+
+.navLink {
+  text-decoration: none;
+  color: inherit;
+  font-size: 1.1rem;
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    padding: 0.75rem 1rem;
+  }
+  
+  .navList {
+    gap: 1rem;
+  }
+  
+  .navLink {
+    font-size: 1rem;
+  }
+} 
